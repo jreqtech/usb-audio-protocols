@@ -1,0 +1,35 @@
+{
+  "kind": "decoded observation summary",
+  "manufacturer": "EPZ Technology",
+  "product": "TP65",
+  "vid": "0x3302",
+  "pid": "0x4325",
+  "device_version": "0x0001",
+  "tested_firmware": [
+    "0.4"
+  ],
+  "windows_hid": {
+    "interface_number": 0,
+    "collection_label": "MI_00",
+    "usage_page": "0x000C",
+    "usage": "0x0001",
+    "input_report_bytes": 64,
+    "output_report_bytes": 64,
+    "feature_report_bytes": 0
+  },
+  "android_hid": {
+    "interface_number": 0,
+    "interrupt_in": "0x86",
+    "interrupt_out": "0x05",
+    "evidence": "Contour USB session logs"
+  },
+  "report_id": "0x4B",
+  "raw_hid_report_descriptor": null,
+  "complete_configuration_descriptor": null,
+  "usb_audio_class_descriptors": null,
+  "evidence": [
+    "E1",
+    "E4",
+    "E6"
+  ]
+}

@@ -1,0 +1,12 @@
+EPZ TP65, firmware 0.4. Selected test4 shelf writes and readbacks.
+Source: sanitized Android ContourUsb capture (research evidence E6).
+Each line contains a full 64-byte report including ID 4B.
+The RX frame is a later indexed reply. Intervening RAM apply and queries omitted.
+
+Band 1 - Low Shelf
+TX 4b 01 09 18 00 01 00 00 97 93 e0 3f 67 16 d7 80 5f d4 48 3f b7 aa 28 7f 28 59 d6 c0 64 00 b6 00 00 fa 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+RX 4b 80 09 00 00 01 00 00 97 93 e0 3f 67 16 d7 80 5f d4 48 3f b7 aa 28 7f 28 59 d6 c0 64 00 b6 00 00 fa 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+Band 7 - High Shelf
+TX 4b 01 09 18 00 07 00 00 1a 83 78 22 09 1d d7 cb 85 9c 4e 14 cc 0a 60 69 8c b8 01 d4 a0 0f b6 00 00 fa 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+RX 4b 80 09 00 00 07 00 00 1a 83 78 22 09 1d d7 cb 85 9c 4e 14 cc 0a 60 69 8c b8 01 d4 a0 0f b6 00 00 fa 03 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
